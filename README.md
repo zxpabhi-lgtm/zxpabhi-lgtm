@@ -1,91 +1,101 @@
-&#x20;\<!-- 🌷 ABHIJEET'S GITHUB PROFILE -->
+ <div align="center">
 
-\<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=EADCCB&height=180&section=header&text=abhijeet&fontSize=65&fontColor=594638&fontAlignY=48&animation=fadeIn&desc=✦%20a%20little%20space%20on%20the%20internet%20✦&descSize=13&descColor=806B5B&descAlignY=75"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&color=0\:ead7c3,50\:d6b59b,100:9b7761&height=220&section=header&text=Abhijeet&fontSize=65&fontColor=49382e&animation=fadeIn&fontAlignY=45](https://capsule-render.vercel.app/api?type=venom\&color=0\:ead7c3,50\:d6b59b,100:9b7761\&height=220\&section=header\&text=Abhijeet\&fontSize=65\&fontColor=49382e\&animation=fadeIn\&fontAlignY=45)" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&duration=3500&pause=1200&color=806B5B&center=true&vCenter=true&width=500&lines=somewhere+between+curiosity+and+creativity;writing+code%2C+one+line+at+a+time;welcome+to+my+little+corner+%E2%9C%BF" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3000&pause=1000&color=9B7761&center=true&vCenter=true&width=500&lines=Hello+there%2C+welcome+to+my+corner+%E2%9C%A8;A+student+who+enjoys+creating+with+code;Learning%2C+experimenting+and+building+%F0%9F%8C%B7](https://readme-typing-svg.demolab.com?font=Georgia\&size=19\&duration=3000\&pause=1000\&color=9B7761\&center=true\&vCenter=true\&width=500\&lines=Hello+there%2C+welcome+to+my+corner+%E2%9C%A8;A+student+who+enjoys+creating+with+code;Learning%2C+experimenting+and+building+%F0%9F%8C%B7)" alt="Typing SVG" />
+</div>
 
-\<br/>
+<br/>
 
+<table>
+<tr>
+<td width="58%" valign="top">
 
+### 01 — The person
 
-\</div>
+Hello, I'm **Abhijeet**.
 
----
+A student at **Dayanand Anglo-Vedic School, Medininagar**.
 
-## 🍂 A little about me
+I spend my time exploring code, experimenting with ideas and making things on my computer.
 
-\<img align="right" width="175" src="[https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif](https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif)"/>
+Currently learning Python and exploring web development.
 
-- 👋 Hey, I'm **Abhijeet**
-- 🎓 Student at **Dayanand Anglo-Vedic School, Medininagar**
-- 💻 I enjoy coding and exploring technology
-- 🐍 Currently working with Python
-- 🌱 Always curious to learn something new
+</td>
+<td width="42%" align="center" valign="middle">
 
-\<br clear="right"/>
+<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
----
+</td>
+</tr>
+</table>
 
-## ☕ My coding space
+<br/>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github.com/user-attachments/assets/29cf9353-a43a-4750-bcf1-94fb6a17c9bb](https://github.com/user-attachments/assets/29cf9353-a43a-4750-bcf1-94fb6a17c9bb)" width="48%"/>
-\<img src="[https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e](https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e)" width="48%"/>
+### 02 — Things I work with
 
-\</div>
+<img src="https://skillicons.dev/icons?i=python,html,css,js,vscode,git,github&theme=light" />
 
-### 🧸 Languages & tools
+</div>
 
-\<div align="center">
+<br/>
 
+### 03 — Selected projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
+**01. Atomverse**
 
+An exploration of the digital universe.
 
-\
+[Explore repository ↗](https://github.com/zxpabhi-lgtm/Atomverse)
 
+</td>
+<td width="50%" valign="top">
 
-\</div>
+**02. AbhijeetCLI**
 
----
+A personal command-line project.
 
-## 🌻 Things I've created
+[Explore repository ↗](https://github.com/zxpabhi-lgtm/AbhijeetCLI)
 
-\<div align="center">
+</td>
+</tr>
+</table>
 
-\<a href="[https://github.com/zxpabhi-lgtm/Atomverse](https://github.com/zxpabhi-lgtm/Atomverse)"> \<img src="[https://img.shields.io/badge/🌌\_ATOMVERSE-9b7761?style=for-the-badge](https://img.shields.io/badge/🌌_ATOMVERSE-9b7761?style=for-the-badge)" /> \</a>
+<br/>
 
-\<a href="[https://github.com/zxpabhi-lgtm/AbhijeetCLI](https://github.com/zxpabhi-lgtm/AbhijeetCLI)"> \<img src="[https://img.shields.io/badge/⌨️\_ABHIJEETCLI-bb9980?style=for-the-badge](https://img.shields.io/badge/⌨️_ABHIJEETCLI-bb9980?style=for-the-badge)" /> \</a>
+<div align="center">
 
-\</div>
+### 04 — The GitHub journal
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=zxpabhi-lgtm&show_icons=true&hide_border=true&bg_color=F4EBDD&title_color=795C48&text_color=705D50&icon_color=B58D70&ring_color=B58D70"/>
 
-## 🌸 A little corner of the internet
+<img width="49%" src="https://streak-stats.demolab.com?user=zxpabhi-lgtm&hide_border=true&background=F4EBDD&ring=B58D70&fire=C58B69&currStreakLabel=795C48&sideLabels=795C48&currStreakNum=705D50&sideNums=705D50&dates=9A8776"/>
 
-\<div align="center">
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zxpabhi-lgtm&layout=compact&hide_border=true&bg_color=F4EBDD&title_color=795C48&text_color=705D50"/>
 
-\<img src="[https://github.com/user-attachments/assets/82eb3cb7-5258-41e2-a736-0aeee5b7fd3a](https://github.com/user-attachments/assets/82eb3cb7-5258-41e2-a736-0aeee5b7fd3a)" width="80%"/>
+</div>
 
-\<br/>\<br/>
+<br/>
 
-\<img src="[https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif](https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif)" width="180"/>
+<div align="center">
 
-*slow days, warm coffee and little bits of code.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=EADCCB&height=2"/>
 
-\</div>
+<img width="180" src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif"/>
 
----
+<br/>
 
-\<div align="center">
+*made of little ideas and late-night experiments.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=wave&color=0:9b7761,50\:d6b59b,100\:ead7c3&height=120&section=footer](https://capsule-render.vercel.app/api?type=wave\&color=0:9b7761,50\:d6b59b,100\:ead7c3\&height=120\&section=footer)"/>
+**Thanks for visiting.**
 
-**Thanks for stopping by! ♡**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=EADCCB&height=100&section=footer"/>
 
-\<sub>Made with ☕ and a little bit of curiosity.\</sub>
-
-\</div>
+</div>
